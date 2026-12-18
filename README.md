@@ -1,1 +1,1 @@
-<p align="center"><img src="./assets/dj.gif" width="96"></p>
+<p align="center"><img src="./assets/mouse.gif" height="52" align="top"> <img src="./assets/boombox.gif" height="110"> <img src="./assets/surfing.gif" height="64" align="top"> <img src="./assets/dj.gif" height="140"> <img src="./assets/santa.gif" height="70" align="middle"></p>
