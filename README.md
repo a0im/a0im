@@ -1,1 +1,1 @@
-<p align="center"><img src="./assets/mouse.gif" height="68" align="top"> <img src="./assets/boombox.gif" height="143"> <img src="./assets/surfing.gif" height="83" align="top"> <img src="./assets/dj.gif" height="182"> <img src="./assets/santa.gif" height="91" align="middle"></p>
+<p align="center"><img src="./assets/mouse.gif" height="68" align="top"> <img src="./assets/boombox.gif" height="148"> <img src="./assets/surfing.gif" height="83" align="top"> <img src="./assets/dj.gif" height="172"> <img src="./assets/santa.gif" height="91" align="middle"></p>
