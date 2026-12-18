@@ -1,14 +1,1 @@
-
-
-
-<div align="center">
-<br>
-         
-
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact)](https://github.com/a0im)
-
-</div>
-
-
-
+<p align="center"><img src="./assets/glass.jpg" width="24%"> <img src="./assets/glass-film.jpg" width="24%"> <img src="./assets/glass-faded.jpg" width="24%"> <img src="./assets/glass-bw.jpg" width="24%"></p>
