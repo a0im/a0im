@@ -1,1 +1,1 @@
-<p align="center"><img src="./assets/glass.jpg" width="25%"><img src="./assets/glass-film.jpg" width="25%"><img src="./assets/glass-faded.jpg" width="25%"><img src="./assets/glass-bw.jpg" width="25%"></p>
+<p align="center"><img src="./assets/dj.gif"></p>
